@@ -8,7 +8,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 BCT Student at **MVJ College Of Engineering (CGPA: 8.3)**
+- 🎓 B.E Student at **MVJ College Of Engineering (CGPA: 8.3)**
 - 💻 Passionate about **Full-Stack Development, Cloud, and Scalable Systems**
 - 🚀 Interested in **Backend Engineering, Microservices & DevOps**
 - 🌱 Currently learning **Microservices Architecture & Advanced CI/CD**
